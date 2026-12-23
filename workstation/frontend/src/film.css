@@ -1,0 +1,30 @@
+#root:has(.film) main {
+  height: calc(100dvh - 34px);
+}
+.film {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 34px;
+  padding: 0 12px;
+  background: var(--surface);
+  border-top: 1px solid var(--rim);
+}
+.film strong {
+  color: var(--warning);
+}
+.film output {
+  font: 12px var(--mono);
+}
+.film input[type="range"] {
+  flex: 1;
+  min-width: 100px;
+}
+.film span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.film select {
+  max-width: 230px;
+}

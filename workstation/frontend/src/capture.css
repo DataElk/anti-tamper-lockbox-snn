@@ -1,0 +1,95 @@
+.guided .capture-fields,
+.guided .capture-labels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+}
+.guided .capture-fields {
+  grid-template-columns: 1.7fr 1fr;
+}
+.guided .capture-labels button {
+  margin: 0;
+  padding: 0 7px;
+  height: 31px;
+  justify-content: flex-start;
+  gap: 6px;
+}
+.guided .capture-labels button span {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+.guided .capture-labels button[aria-pressed="true"] kbd {
+  color: inherit;
+}
+.guided .capture-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 12px 0 6px;
+  color: var(--secondary);
+}
+.guided .capture-total b {
+  font-weight: 500;
+  color: var(--primary);
+}
+.guided .take-state {
+  border: 1px solid var(--edge);
+  background: var(--well);
+  box-shadow: var(--inset);
+  padding: 10px 12px;
+  margin-top: 13px;
+  border-left: 3px solid var(--muted);
+  min-height: 84px;
+}
+.guided .take-state strong {
+  font-size: 17px;
+  font-weight: 500;
+}
+.guided .take-state div {
+  margin-top: 5px;
+  color: var(--secondary);
+  line-height: 1.4;
+}
+.guided .take-state:is(.ready, .saved) {
+  border-left-color: var(--normal);
+}
+.guided .take-state:is(.ready, .saved) strong {
+  color: var(--normal);
+}
+.guided .take-state.capturing {
+  border-left-color: var(--warning);
+}
+.guided .take-state.capturing strong {
+  color: var(--warning);
+}
+.guided .take-trace {
+  display: block;
+  width: 100%;
+  height: 42px;
+  background: var(--well);
+  margin-bottom: 4px;
+}
+.guided .take-path {
+  display: grid;
+  border-top: 1px solid var(--rim);
+  margin-top: 12px;
+  padding-top: 8px;
+  gap: 3px;
+}
+.guided > button.primary,
+.guided > button.danger {
+  height: 29px;
+}
+@media (max-height: 710px) {
+  .guided .take-state {
+    min-height: 68px;
+    padding: 7px 9px;
+    margin-top: 8px;
+  }
+  .guided .capture-total {
+    margin-top: 8px;
+  }
+  .guided .take-trace {
+    height: 30px;
+  }
+}

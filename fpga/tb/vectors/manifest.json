@@ -1,0 +1,559 @@
+{
+  "n_unit_vectors": 102,
+  "n_weight_banks": 5,
+  "n_windows": 24,
+  "windows": [
+    {
+      "id": 0,
+      "name": "B0_W00_ALL_ZERO",
+      "bank_id": 0,
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status_hex": "0x4C",
+      "pred_class": 0,
+      "abstain": true,
+      "zero_flag": true,
+      "tie_flag": false,
+      "tamper_flag": false,
+      "final_v_out": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "name": "B0_W01_CLASS0_KNOCK",
+      "bank_id": 0,
+      "counts": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "status_hex": "0x40",
+      "pred_class": 0,
+      "abstain": false,
+      "zero_flag": false,
+      "tie_flag": false,
+      "tamper_flag": false,
+      "final_v_out": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "name": "B0_W02_CLASS1_SLIDE",
+      "bank_id": 0,
+      "counts": [
+        0,
+        18,
+        0,
+        0
+      ],
+      "status_hex": "0x41",
+      "pred_class": 1,
+      "abstain": false,
+      "zero_flag": false,
+      "tie_flag": false,
+      "tamper_flag": false,
+      "final_v_out": [
+        0,
+        0,
+        -14,
+        0
+      ]
+    },
+    {
+      "id": 3,
+      "name": "B0_W03_CLASS2_PRY",
+      "bank_id": 0,
+      "counts": [
+        0,
+        0,
+        15,
+        0
+      ],
+      "status_hex": "0x62",
+      "pred_class": 2,
+      "abstain": false,
+      "zero_flag": false,
+      "tie_flag": false,
+      "tamper_flag": true,
+      "final_v_out": [
+        -18,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 4,
+      "name": "B0_W04_CLASS3_SAW",
+      "bank_id": 0,
+      "counts": [
+        0,
+        0,
+        32,
+        63
+      ],
+      "status_hex": "0x63",
+      "pred_class": 3,
+      "abstain": false,
+      "zero_flag": false,
+      "tie_flag": false,
+      "tamper_flag": true,
+      "final_v_out": [
+        -1139,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 5,
+      "name": "B0_W05_CONSECUTIVE_RESET",
+      "bank_id": 0,
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status_hex": "0x4C",
+      "pred_class": 0,
+      "abstain": true,
+      "zero_flag": true,
+      "tie_flag": false,
+      "tamper_flag": false,
+      "final_v_out": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 6,
+      "name": "B1_W06_DECAY_TO_ZERO",
+      "bank_id": 1,
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status_hex": "0x4C",
+      "pred_class": 0,
+      "abstain": true,
+      "zero_flag": true,
+      "tie_flag": false,
+      "tamper_flag": false,
+      "final_v_out": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 7,
+      "name": "B1_W07_SUBTHRESH_RESIDUALS",
+      "bank_id": 1,
+      "counts": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "status_hex": "0x63",
+      "pred_class": 3,
+      "abstain": false,
+      "zero_flag": false,
+      "tie_flag": false,
+      "tamper_flag": true,
+      "final_v_out": [
+        -1,
+        -38,
+        -41,
+        63
+      ]
+    },
+    {
+      "id": 8,
+      "name": "B1_W08_THRESH_63_VS_64",
+      "bank_id": 1,
+      "counts": [
+        0,
+        0,
+        0,
+        10
+      ],
+      "status_hex": "0x63",
+      "pred_class": 3,
+      "abstain": false,
+      "zero_flag": false,
+      "tie_flag": false,
+      "tamper_flag": true,
+      "final_v_out": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 9,
+      "name": "B2_W09_DEEP_NEG_RAIL",
+      "bank_id": 2,
+      "counts": [
+        0,
+        127,
+        0,
+        0
+      ],
+      "status_hex": "0x41",
+      "pred_class": 1,
+      "abstain": false,
+      "zero_flag": false,
+      "tie_flag": false,
+      "tamper_flag": false,
+      "final_v_out": [
+        -32752,
+        0,
+        -8689,
+        -16369
+      ]
+    },
+    {
+      "id": 10,
+      "name": "B2_W10_HYPERPOL_RECOVERY",
+      "bank_id": 2,
+      "counts": [
+        0,
+        59,
+        0,
+        0
+      ],
+      "status_hex": "0x41",
+      "pred_class": 1,
+      "abstain": false,
+      "zero_flag": false,
+      "tie_flag": false,
+      "tamper_flag": false,
+      "final_v_out": [
+        -32033,
+        0,
+        -8506,
+        -16013
+      ]
+    },
+    {
+      "id": 11,
+      "name": "B3_W11_TIE_2WAY_BENIGN",
+      "bank_id": 3,
+      "counts": [
+        4,
+        4,
+        0,
+        0
+      ],
+      "status_hex": "0x54",
+      "pred_class": 0,
+      "abstain": true,
+      "zero_flag": false,
+      "tie_flag": true,
+      "tamper_flag": false,
+      "final_v_out": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 12,
+      "name": "B3_W12_TIE_2WAY_TAMPER",
+      "bank_id": 3,
+      "counts": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "status_hex": "0x56",
+      "pred_class": 2,
+      "abstain": true,
+      "zero_flag": false,
+      "tie_flag": true,
+      "tamper_flag": false,
+      "final_v_out": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 13,
+      "name": "B3_W13_TIE_3WAY",
+      "bank_id": 3,
+      "counts": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "status_hex": "0x55",
+      "pred_class": 1,
+      "abstain": true,
+      "zero_flag": false,
+      "tie_flag": true,
+      "tamper_flag": false,
+      "final_v_out": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 14,
+      "name": "B3_W14_TIE_4WAY",
+      "bank_id": 3,
+      "counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "status_hex": "0x54",
+      "pred_class": 0,
+      "abstain": true,
+      "zero_flag": false,
+      "tie_flag": true,
+      "tamper_flag": false,
+      "final_v_out": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 15,
+      "name": "B4_W15_SPARSE_0",
+      "bank_id": 4,
+      "counts": [
+        6,
+        5,
+        10,
+        3
+      ],
+      "status_hex": "0x62",
+      "pred_class": 2,
+      "abstain": false,
+      "zero_flag": false,
+      "tie_flag": false,
+      "tamper_flag": true,
+      "final_v_out": [
+        0,
+        -165,
+        0,
+        15
+      ]
+    },
+    {
+      "id": 16,
+      "name": "B4_W16_SPARSE_1",
+      "bank_id": 4,
+      "counts": [
+        5,
+        6,
+        11,
+        4
+      ],
+      "status_hex": "0x62",
+      "pred_class": 2,
+      "abstain": false,
+      "zero_flag": false,
+      "tie_flag": false,
+      "tamper_flag": true,
+      "final_v_out": [
+        -42,
+        -175,
+        0,
+        -210
+      ]
+    },
+    {
+      "id": 17,
+      "name": "B4_W17_SPARSE_2",
+      "bank_id": 4,
+      "counts": [
+        5,
+        7,
+        2,
+        2
+      ],
+      "status_hex": "0x41",
+      "pred_class": 1,
+      "abstain": false,
+      "zero_flag": false,
+      "tie_flag": false,
+      "tamper_flag": false,
+      "final_v_out": [
+        0,
+        -9,
+        -16,
+        0
+      ]
+    },
+    {
+      "id": 18,
+      "name": "B4_W18_SPARSE_3",
+      "bank_id": 4,
+      "counts": [
+        5,
+        5,
+        6,
+        5
+      ],
+      "status_hex": "0x62",
+      "pred_class": 2,
+      "abstain": false,
+      "zero_flag": false,
+      "tie_flag": false,
+      "tamper_flag": true,
+      "final_v_out": [
+        -37,
+        0,
+        -41,
+        -29
+      ]
+    },
+    {
+      "id": 19,
+      "name": "B4_W19_DENSE_0",
+      "bank_id": 4,
+      "counts": [
+        6,
+        56,
+        30,
+        10
+      ],
+      "status_hex": "0x41",
+      "pred_class": 1,
+      "abstain": false,
+      "zero_flag": false,
+      "tie_flag": false,
+      "tamper_flag": false,
+      "final_v_out": [
+        -243,
+        -254,
+        -80,
+        -734
+      ]
+    },
+    {
+      "id": 20,
+      "name": "B4_W20_DENSE_1",
+      "bank_id": 4,
+      "counts": [
+        7,
+        61,
+        31,
+        3
+      ],
+      "status_hex": "0x41",
+      "pred_class": 1,
+      "abstain": false,
+      "zero_flag": false,
+      "tie_flag": false,
+      "tamper_flag": false,
+      "final_v_out": [
+        -240,
+        0,
+        -129,
+        -112
+      ]
+    },
+    {
+      "id": 21,
+      "name": "B4_W21_DENSE_2",
+      "bank_id": 4,
+      "counts": [
+        4,
+        64,
+        31,
+        8
+      ],
+      "status_hex": "0x41",
+      "pred_class": 1,
+      "abstain": false,
+      "zero_flag": false,
+      "tie_flag": false,
+      "tamper_flag": false,
+      "final_v_out": [
+        -352,
+        0,
+        -33,
+        -302
+      ]
+    },
+    {
+      "id": 22,
+      "name": "B4_W22_RAW_6BIT_STRESS",
+      "bank_id": 4,
+      "counts": [
+        10,
+        81,
+        46,
+        25
+      ],
+      "status_hex": "0x41",
+      "pred_class": 1,
+      "abstain": false,
+      "zero_flag": false,
+      "tie_flag": false,
+      "tamper_flag": false,
+      "final_v_out": [
+        -39,
+        0,
+        -69,
+        0
+      ]
+    },
+    {
+      "id": 23,
+      "name": "B4_W23_DELTA_ENCODER_E2E",
+      "bank_id": 4,
+      "counts": [
+        75,
+        70,
+        52,
+        44
+      ],
+      "status_hex": "0x40",
+      "pred_class": 0,
+      "abstain": false,
+      "zero_flag": false,
+      "tie_flag": false,
+      "tamper_flag": false,
+      "final_v_out": [
+        0,
+        37,
+        51,
+        28
+      ]
+    }
+  ]
+}

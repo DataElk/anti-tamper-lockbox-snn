@@ -1,0 +1,7 @@
+node_modules/
+dist/
+captures/
+*.log
+/user_settings.json
+/user_settings.json.tmp
+/takes/

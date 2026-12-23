@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Simulation & FPGA build outputs
+*.vvp
+*.vcd
+*.fst
+*.out
+fpga/build/
+fpga/impl/
+
+# Firmware build outputs
+.pio/
+build/
+sdkconfig.old
+
+# Local data captures & large scratch outputs (keep golden test vectors tracked)
+ml/data/raw/
+ml/checkpoints/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+/firmware/desk_s3/phone_key.local.h
